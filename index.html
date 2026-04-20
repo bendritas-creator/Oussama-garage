@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MOTRIO Maintenance automobile</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+}
+
+/* HEADER */
+header {
+    background: #b30000;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* LOGO */
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: black;
+    background: white;
+    padding: 3px 8px;
+    border-radius: 5px;
+    margin-left: 5px;
+}
+
+/* HERO */
+.hero {
+    height: 60vh;
+    background: url('https://i.imgur.com/arpO4OV.jpeg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero h2 {
+    background: rgba(0,0,0,0.6);
+    padding: 15px 20px;
+    border-radius: 10px;
+}
+
+/* SECTIONS */
+section {
+    padding: 25px;
+    text-align: center;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: #222;
+    padding: 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    background: #b30000;
+}
+
+/* BUTTONS */
+button {
+    background: #b30000;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 5px;
+}
+
+button:hover {
+    background: red;
+}
+
+/* MAP */
+iframe {
+    border-radius: 10px;
+    width: 100%;
+    height: 300px;
+}
+
+/* FOOTER */
+footer {
+    background: black;
+    padding: 15px;
+    text-align: center;
+    font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🔧 MOTRIO <span>Auto</span></div>
+</header>
+
+<div class="hero">
+    <h2>Votre voiture entre de bonnes mains 🔧</h2>
+</div>
+
+<section>
+    <h2>Nos Services</h2>
+    <div class="services">
+        <div class="card">Vidange</div>
+        <div class="card">Mécanique générale</div>
+        <div class="card">Diagnostic</div>
+        <div class="card">Électricité automobile</div>
+    </div>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <p>📍 Cité de lycée n° 285, Tiaret 14000</p>
+    <p>📞 0559 58 84 51</p>
+
+    <a href="tel:0559588451">
+        <button>Appeler maintenant</button>
+    </a>
+
+    <a href="https://wa.me/213559588451" target="_blank">
+        <button>WhatsApp</button>
+    </a>
+</section>
+
+<section>
+    <h2>Localisation</h2>
+    <iframe 
+        src="https://www.google.com/maps?q=Cité%20de%20lycée%20n°%20285%20Tiaret%2014000&output=embed">
+    </iframe>
+</section>
+
+<footer>
+    © 2026 MOTRIO Maintenance automobile - Tous droits réservés
+</footer>
+
+</body>
+</html>
